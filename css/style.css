@@ -1,0 +1,71 @@
+
+/* Style for the toggle switches container */
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Arial, sans-serif;
+}
+
+/* Style for the toggle switch input */
+.form-check-input {
+    width: 50px;
+    height: 25px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: #ccc;
+    outline: none;
+    border-radius: 25px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Checked state styling */
+.form-check-input:checked {
+    background-color: #4CAF50;
+}
+
+/* Styling for the toggle knob */
+.form-check-input::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 21px;
+    height: 21px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Move the knob when checked */
+.form-check-input:checked::before {
+    transform: translateX(25px);
+}
+
+/* Style for the label */
+.form-check-label {
+    font-size: 14px;
+    color: #333;
+}
+
+
+/* Make cards in the row have equal height */
+.equal-height > div {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Ensure the card-body fills the available space */
+.equal-height .card {
+    flex: 1;
+}
+
+/* Match table heights inside cards */
+.equal-height .table-responsive {
+    height: 100%;
+    overflow: auto;
+}
